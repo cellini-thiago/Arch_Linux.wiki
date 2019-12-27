@@ -260,7 +260,7 @@ LANG=en_US.UTF-8
 
 ADICIONAR LINHA ACIMA NO ARQUIVO [LOCALE.CONF]</code></pre>
 
-* Set the [LANG] variable for the ramdisk creation:
+* Set the [**LANG**] variable for the ramdisk creation:
 <pre><code>[root@archlinux ~]# export LANG=en_US.UTF-8</code></pre>
 
 * Hardware clock time:
