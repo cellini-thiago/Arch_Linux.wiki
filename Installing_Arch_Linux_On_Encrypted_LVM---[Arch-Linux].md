@@ -181,7 +181,7 @@ APOS EDIÇÃO, SALVA O ARQUIVO E SAIA DO MESMO.</code></pre>
 * INICIAR O SERVIÇO DE REDE:
 <pre><code>[root@archlinux ~]# netctl start wireless-[NAME-SSID-NETWORK]</code></pre>
 
-* VERIFICAR SE PEGOU [IP]:
+* VERIFICAR SE PEGOU [**IP**]:
 <pre><code>[root@archlinux ~]# ip a
 1: lo: <LOOPBACK,UP,LOWER_UP> mtu 65536 qdisc noqueue state UNKNOWN group default qlen 1000
     link/loopback 00:00:00:00:00:00 brd 00:00:00:00:00:00
