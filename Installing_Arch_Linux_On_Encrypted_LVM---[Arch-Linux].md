@@ -266,7 +266,7 @@ ADICIONAR LINHA ACIMA NO ARQUIVO [LOCALE.CONF]</code></pre>
 * Hardware clock time:
 <pre><code>[root@archlinux ~]# hwclock --systohc --utc</code></pre>
 
-* Enable [SSHD]:
+* Enable [**SSHD**]:
 <pre><code>[root@archlinux ~]# systemctl enable sshd.service</code></pre>
 
 * Set [**root**] password:
