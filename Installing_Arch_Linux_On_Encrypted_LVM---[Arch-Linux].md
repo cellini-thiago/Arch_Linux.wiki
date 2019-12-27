@@ -221,7 +221,7 @@ TECLE [**ENTER**] PARA INSTALAR TODOS OS PACOTES E CONFIRME A INSTALAÇÃO COM [
 <pre><code>[root@archlinux ~]# arch-chroot /mnt</code></pre>
 
 * Installation packages [**USEFUL**]:
-<pre><code>[root@archlinux ~]# pacman -S openssh grub-bios os-prober linux-headers linux-lts linux-lts-headers wpa_supplicant wireless_tools dialog networkmanager network-manager-applet gnome-keyring vim git</code></pre>
+<pre><code>[root@archlinux ~]# pacman -S openssh grub-bios os-prober linux-headers linux-lts linux-lts-headers wpa_supplicant wireless_tools dialog networkmanager network-manager-applet gnome-keyring vim git ntfs-3g ntfsprogs</code></pre>
 TECLE [**ENTER**] PARA INSTALAR TODOS OS PACOTES E CONFIRME A INSTALAÇÃO COM [**YES**]
 
 ##### AGUARDAR O TERMINO DA INSTALAÇÃO DOS PACOTES ACIMA.
