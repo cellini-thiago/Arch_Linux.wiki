@@ -2,19 +2,22 @@
 
 > Nesse wiki você ira encontrar tudo a respeito do monstruoso [ **Arch_Linux** ], desde umas configurações simples até mesmo a instalação completa em passo a passo.
 
-* **ARCH_LINUX - [ INSTALANDO_YAOURT ]**
+* **ARCH_LINUX - [INSTALANDO_YAOURT]**
 <li>
 <a href="https://github.com/cellini-thiago/Arch_Linux/wiki/Como-instalar-o-%5BYaourt%5D-compilando-no-%5B-Arch_Linux-%5D">Como instalar o [Yaourt] compilando no [Arch_Linux]</a>
 </li>
 
+###
+
+* **ARCH_LINUX - [INSTALLING_ARCH_LINUX_ON_ENCRYPTED_LVM]**
 <li>
 <a href="https://github.com/cellini-thiago/Arch_Linux/wiki/Installing_Arch_Linux_On_Encrypted_LVM---%5BArch-Linux%5D">Installing_Arch_Linux_On_Encrypted_LVM [Arch Linux]</a>
 </li>
 
 ###
 
-* **ARCH_LINUX - [ INSTALAÇÃO_ARCH_LINUX | ARM - RASPBERRY_PI]**
+* **ARCH_LINUX - [INSTALAÇÃO_ARCH_LINUX | ARM - RASPBERRY_PI]**
 <li>
-<a href="https://github.com/cellini-thiago/Arch_Linux/wiki/Raspberry-Pi-%7C-Install-%5B-Arch-Linux-ARM-%5D">Raspberry Pi | Install [ Arch Linux ARM ]</a>
+<a href="https://github.com/cellini-thiago/Arch_Linux/wiki/Raspberry-Pi-%7C-Install-%5B-Arch-Linux-ARM-%5D">Raspberry Pi | Install [Arch Linux ARM]</a>
 </li>
 
