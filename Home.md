@@ -8,7 +8,7 @@
 </li>
 
 <li>
-<a href"https://github.com/cellini-thiago/Arch_Linux/wiki/Installing_Arch_Linux_On_Encrypted_LVM---%5BArch-Linux%5D">Installing_Arch_Linux_On_Encrypted_LVM [Arch Linux]</a>
+<a href="https://github.com/cellini-thiago/Arch_Linux/wiki/Installing_Arch_Linux_On_Encrypted_LVM---%5BArch-Linux%5D">Installing_Arch_Linux_On_Encrypted_LVM [Arch Linux]</a>
 </li>
 
 ###
