@@ -4,7 +4,11 @@
 
 * **ARCH_LINUX - [ INSTALANDO_YAOURT ]**
 <li>
-<a href="https://github.com/cellini-thiago/Arch_Linux/wiki/Como-instalar-o-%5BYaourt%5D-compilando-no-%5B-Arch_Linux-%5D">Como instalar o [Yaourt] compilando no [ Arch_Linux ]</a>
+<a href="https://github.com/cellini-thiago/Arch_Linux/wiki/Como-instalar-o-%5BYaourt%5D-compilando-no-%5B-Arch_Linux-%5D">Como instalar o [Yaourt] compilando no [Arch_Linux]</a>
+</li>
+
+<li>
+<a href"https://github.com/cellini-thiago/Arch_Linux/wiki/Installing_Arch_Linux_On_Encrypted_LVM---%5BArch-Linux%5D">Installing_Arch_Linux_On_Encrypted_LVM [Arch Linux]</a>
 </li>
 
 ###
