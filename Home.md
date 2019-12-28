@@ -21,3 +21,9 @@
 <a href="https://github.com/cellini-thiago/Arch_Linux/wiki/Raspberry-Pi-%7C-Install-%5B-Arch-Linux-ARM-%5D">Raspberry Pi | Install [Arch Linux ARM]</a>
 </li>
 
+###
+
+* **ARCH_LINUX - [INSTALAÇÕES_PROGRAMAS_UTEIS]**
+<li>
+<a href="https://github.com/cellini-thiago/Arch_Linux/wiki/Install-VMware_Player-%5BARCH_LINUX%5D">Install VMware_Player [Arch_Linux]</a>
+</li>
