@@ -14,6 +14,10 @@
 <a href="https://github.com/cellini-thiago/Arch_Linux/wiki/Installing_Arch_Linux_On_Encrypted_LVM---%5BArch-Linux%5D">Installing_Arch_Linux_On_Encrypted_LVM [Arch Linux]</a>
 </li>
 
+<li>
+<a href="https://github.com/cellini-thiago/Arch_Linux/wiki/Arch-Install-LVM---LUKS---%5BArch_Linux%5D">Arch Install LVM LUKS [Arch_Linux]</a>
+</li>
+
 ###
 
 * **ARCH_LINUX - [INSTALAÇÃO_ARCH_LINUX | ARM - RASPBERRY_PI]**
@@ -30,4 +34,12 @@
 
 <li>
 <a href="https://github.com/cellini-thiago/Arch_Linux/wiki/Error-ao-inicializar-maquinas-virtuais-no-VMWARE---%5BArch_Linux%5D">Error ao Inicializar Maquinas Virtuais no VMWARE [Arch_Linux]</a>
+</li>
+
+<li>
+<a href="https://github.com/cellini-thiago/Arch_Linux/wiki/Post-Install-Configuration---%5BArch_Linux%5D">Post Install Configuration [Arch_Linux]</a>
+</li>
+
+<li>
+<a href="https://github.com/cellini-thiago/Arch_Linux/wiki/Tools---%5BArch_Linux%5D">Tools [Arch_Linux]</a>
 </li>
