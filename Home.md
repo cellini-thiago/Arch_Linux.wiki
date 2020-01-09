@@ -27,3 +27,7 @@
 <li>
 <a href="https://github.com/cellini-thiago/Arch_Linux/wiki/Install-VMware_Player-%5BARCH_LINUX%5D">Install VMware_Player [Arch_Linux]</a>
 </li>
+
+<li>
+<a href="https://github.com/cellini-thiago/Arch_Linux/wiki/Error-ao-inicializar-maquinas-virtuais-no-VMWARE---%5BArch_Linux%5D">Error ao Inicializar Maquinas Virtuais no VMWARE [Arch_Linux]</a>
+</li>
