@@ -11,6 +11,7 @@ cd vmware-host-modules-workstation-15.0.4</code></pre>
 
 > **Error 2**:- Could not open [**/dev/vmmon**]: No such file or directory.
    Please make sure that the kernel module [**vmmon**] is loaded.
+
 > **Error 3**:- Failed to initialize monitor device.
 
 #### FIX:-
