@@ -45,5 +45,5 @@
 </li>
 
 <li>
-<a href="https://github.com/cellini-thiago/Arch_Linux/wiki/Configurar-BLUETOOTH-%5BArch_Linux%5D">Configurar BLUETOOTG [Arch_Linux]</a>
+<a href="https://github.com/cellini-thiago/Arch_Linux/wiki/Configurar-BLUETOOTH-%5BArch_Linux%5D">Configurar BLUETOOTH [Arch_Linux]</a>
 </li>
