@@ -43,3 +43,7 @@
 <li>
 <a href="https://github.com/cellini-thiago/Arch_Linux/wiki/Tools---%5BArch_Linux%5D">Tools [Arch_Linux]</a>
 </li>
+
+<li>
+<a href="https://github.com/cellini-thiago/Arch_Linux/wiki/Configurar-BLUETOOTH-%5BArch_Linux%5D">Configurar BLUETOOTG [Arch_Linux]</a>
+</li>
