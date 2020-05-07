@@ -47,3 +47,7 @@
 <li>
 <a href="https://github.com/cellini-thiago/Arch_Linux/wiki/Configurar-BLUETOOTH-%5BArch_Linux%5D">Configurar BLUETOOTH [Arch_Linux]</a>
 </li>
+
+<li>
+<a href="https://github.com/cellini-thiago/Arch_Linux/wiki/Como-instalar-o-programa-IRPF-no-%5BArch_Linux%5D">Como instalar o programa IRPF [Arch_Linux]</a>
+</li>
