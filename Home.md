@@ -51,3 +51,7 @@
 <li>
 <a href="https://github.com/cellini-thiago/Arch_Linux/wiki/Como-instalar-o-programa-IRPF-no-%5BArch_Linux%5D">Como instalar o programa IRPF [Arch_Linux]</a>
 </li>
+
+<li>
+<a href="https://github.com/cellini-thiago/Arch_Linux/wiki/How-to-install-Google-Chrome-on-Arch-with-Git">How to install Google Chrome on Arch with Git [Arch_Linux] </a>
+</li>
