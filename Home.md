@@ -18,6 +18,10 @@
 <a href="https://github.com/cellini-thiago/Arch_Linux/wiki/Arch-Install-LVM---LUKS---%5BArch_Linux%5D">Arch Install LVM LUKS [Arch_Linux]</a>
 </li>
 
+<li>
+<a href="https://github.com/cellini-thiago/Arch_Linux/wiki/How-to-Boot-Arch-Linux-in-Single-User-Mode---Rescue-Mode">How to Boot Arch Linux in Single User Mode Rescue Mode [Arch_Linux]</a>
+</li>
+
 ###
 
 * **ARCH_LINUX - [INSTALAÇÃO_ARCH_LINUX | ARM - RASPBERRY_PI]**
