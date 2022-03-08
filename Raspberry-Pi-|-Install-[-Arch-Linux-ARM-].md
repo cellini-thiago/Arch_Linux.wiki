@@ -25,7 +25,8 @@ mount /dev/sdX2 root</code></pre>
 
 #### 5. Download and extract the root filesystem (as root, not via sudo):
 <pre><code>wget http://os.archlinuxarm.org/os/ArchLinuxARM-rpi-latest.tar.gz
-bsdtar -xpf ArchLinuxARM-rpi-latest.tar.gz -C rootsync</code></pre>
+bsdtar -xpf ArchLinuxARM-rpi-latest.tar.gz -C root
+sync</code></pre>
 
 #### 6. Move boot files to the first partition:
 <pre><code>mv root/boot/* boot</code></pre>
