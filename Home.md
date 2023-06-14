@@ -11,6 +11,10 @@
 
 * **ARCH_LINUX - [INSTALLING_ARCH_LINUX_ON_ENCRYPTED_LVM]**
 <li>
+<a href="https://github.com/cellini-thiago/Arch_Linux/wiki/Arch-Linux-Full-Installation-Walkthrough-UEFI-(On-LVM-with-Encryption)-Legion-5i">Arch Linux Full Installation Walkthrough UEFI (On LVM with Encryption) (Legion 5i)</a>
+</li>
+
+<li>
 <a href="https://github.com/cellini-thiago/Arch_Linux/wiki/Installing_Arch_Linux_On_Encrypted_LVM---%5BArch-Linux%5D">Installing_Arch_Linux_On_Encrypted_LVM [Arch Linux]</a>
 </li>
 
