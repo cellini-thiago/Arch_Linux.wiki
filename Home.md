@@ -4,7 +4,11 @@
 
 * **ARCH_LINUX - [ERRORS]**
 <li>
-<a href="https://github.com/cellini-thiago/Arch_Linux/wiki/ERROR-AO-ESTENDER-LVOLS-NO-ARCH-LINUX">Error While Extending Filesystems [Arch Linux]</a>
+<a href="https://github.com/cellini-thiago/Arch_Linux/wiki/Error-in-the-system-startup">Error In The System Startup - [Arch Linux]</a>
+</li>
+
+<li>
+<a href="https://github.com/cellini-thiago/Arch_Linux/wiki/ERROR-AO-ESTENDER-LVOLS-NO-ARCH-LINUX">Error While Extending Filesystems - [Arch Linux]</a>
 </li>
 
 ###
