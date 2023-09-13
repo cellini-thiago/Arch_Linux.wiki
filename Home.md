@@ -2,6 +2,13 @@
 
 > Nesse wiki você ira encontrar tudo a respeito do monstruoso [ **Arch_Linux** ], desde umas configurações simples até mesmo a instalação completa em passo a passo.
 
+* **ARCH_LINUX - [ERRORS]**
+<li>
+<a href="https://github.com/cellini-thiago/Arch_Linux/wiki/ERROR-AO-ESTENDER-LVOLS-NO-ARCH-LINUX">Error While Extending Filesystems [Arch Linux]</a>
+</li>
+
+###
+
 * **ARCH_LINUX - [INSTALANDO_YAOURT]**
 <li>
 <a href="https://github.com/cellini-thiago/Arch_Linux/wiki/Como-instalar-o-%5BYaourt%5D-compilando-no-%5B-Arch_Linux-%5D">Como instalar o [Yaourt] compilando no [Arch_Linux]</a>
