@@ -8,7 +8,7 @@
 </li>
 
 <li>
-<a href="https://github.com/cellini-thiago/Arch_Linux/wiki/ERROR-AO-ESTENDER-LVOLS-NO-ARCH-LINUX">Error While Extending Filesystems - [Arch Linux]</a>
+<a href="https://github.com/cellini-thiago/Arch_Linux/wiki/ERROR-AO-ESTENDER-LVOLS-NO-ARCH-LINUX">Error While Extending Filesystems [Arch Linux]</a>
 </li>
 
 ###
