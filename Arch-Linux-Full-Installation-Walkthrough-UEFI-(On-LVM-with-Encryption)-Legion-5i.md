@@ -61,7 +61,7 @@ Entre com a senha</code></pre>
 ##### CRIANDO O LOGICAL VOLUME [ROOT]
 <pre><code># lvcreate -L 30GB volgroup_archlinux -n lvol_root</code></pre>
 
-##### CRIANDO O LOGICAL VOLUME [ROOT]
+##### CRIANDO O LOGICAL VOLUME [HOME]
 <pre><code># lvcreate -L 25GB volgroup_archlinux -n lvol_home</code></pre>
 
 ##### FORMATANDO OS LOGICAL VOLUMES DE S.O
