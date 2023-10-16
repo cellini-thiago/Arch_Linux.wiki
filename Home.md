@@ -52,6 +52,10 @@
 </li>
 
 <li>
+<a href="https://github.com/cellini-thiago/Arch_Linux/wiki/Uninstall-Workstation-Player">Uninstall VMware_Player [Arch_Linux]</a>
+</li>
+
+<li>
 <a href="https://github.com/cellini-thiago/Arch_Linux/wiki/Error-ao-inicializar-maquinas-virtuais-no-VMWARE---%5BArch_Linux%5D">Error ao Inicializar Maquinas Virtuais no VMWARE [Arch_Linux]</a>
 </li>
 
