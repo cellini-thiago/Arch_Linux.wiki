@@ -78,3 +78,7 @@
 <li>
 <a href="https://github.com/cellini-thiago/Arch_Linux/wiki/How-to-install-Google-Chrome-on-Arch-with-Git">How to install Google Chrome on Arch with Git [Arch_Linux] </a>
 </li>
+
+<li>
+<a href="https://github.com/cellini-thiago/Arch_Linux/wiki/Pacman-%E2%80%90-Basic-Commands">Pacman - Basic Commands [Arch_Linux] </a>
+</li>
