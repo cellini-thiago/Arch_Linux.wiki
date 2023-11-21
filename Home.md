@@ -18,6 +18,11 @@
 <a href="https://github.com/cellini-thiago/Arch_Linux/wiki/Como-instalar-o-%5BYaourt%5D-compilando-no-%5B-Arch_Linux-%5D">Como instalar o [Yaourt] compilando no [Arch_Linux]</a>
 </li>
 
+<li>
+<a href="https://github.com/cellini-thiago/Arch_Linux/wiki/Yaourt-%E2%80%90-Basic-Commands">Yaourt - Basic Commands [Arch_Linux] </a>
+</li>
+
+
 ###
 
 * **ARCH_LINUX - [INSTALLING_ARCH_LINUX_ON_ENCRYPTED_LVM]**
