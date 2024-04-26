@@ -22,6 +22,10 @@
 <a href="https://github.com/cellini-thiago/Arch_Linux/wiki/Yaourt-%E2%80%90-Basic-Commands">Yaourt - Basic Commands [Arch_Linux] </a>
 </li>
 
+<li>
+<a href="https://github.com/cellini-thiago/Arch_Linux/wiki/Yaourt-Erro-Ao-Instalar-Pacotes">Yaourt - Erro ao Instalar Pacotes [Arch_Linux] </a>
+</li>
+
 
 ###
 
