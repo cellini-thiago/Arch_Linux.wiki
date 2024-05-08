@@ -10,8 +10,8 @@
 * Você pode então instalar o snap com o seguinte:
 
 <pre><code>[cellini@archlinux ~]$ git clone https://aur.archlinux.org/snapd.git
-cd snapd
-makepkg -si</code></pre>
+[cellini@archlinux ~]$ cd snapd
+[cellini@archlinux ~]$ makepkg -si</code></pre>
 
 * Uma vez instalada, a unidade systemd que gerencia o soquete de comunicação snap principal precisa ser habilitada:
 
