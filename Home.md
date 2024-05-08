@@ -91,3 +91,8 @@
 <li>
 <a href="https://github.com/cellini-thiago/Arch_Linux/wiki/Pacman-%E2%80%90-Basic-Commands">Pacman - Basic Commands [Arch_Linux] </a>
 </li>
+
+
+<li>
+<a href="https://github.com/cellini-thiago/Arch_Linux/wiki/Install-Opera-At-Arch-Linux">Install Opera At [Arch_Linux] </a>
+</li>
