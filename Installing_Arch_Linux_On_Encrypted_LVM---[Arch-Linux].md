@@ -197,14 +197,14 @@ APOS EDIÇÃO, SALVA O ARQUIVO E SAIA DO MESMO.</code></pre>
        valid_lft 166936sec preferred_lft 166936sec
     inet6 fe80::fb46:b932:3a16:9649/64 scope link noprefixroute
        valid_lft forever preferred_lft forever</code></pre>
-##### SAIDA DO COMNADO ACIMA MOSTRA QUE A MAQUINA PEGOU [IP], PARA CERTIFICAR QUE A MAQUINA ESTA NA REDE, REALIZE UM PINGUE NA [URL] DO GOOGLE:
-<pre><code>[root@archlinux ~]# ping google.com
-PING google.com (172.217.28.142) 56(84) bytes of data.
-64 bytes from google.com (172.217.28.142): icmp_seq=1 ttl=57 time=42.3 ms
-64 bytes from google.com (172.217.28.142): icmp_seq=2 ttl=57 time=40.6 ms
-64 bytes from google.com (172.217.28.142): icmp_seq=3 ttl=57 time=39.3 ms
-64 bytes from google.com (172.217.28.142): icmp_seq=4 ttl=57 time=41.3 ms</code></pre>
-##### SE A [URL] DO GOOGLE PINGOU, SUA MAQUINA ESTA CONECTADA NA REDE, CASO CONTRARIO, VERIFICAR AS CONFIGURAÇÕES DE REDE ANTES DE PROSSEGUIR COM O PROCEDIMENTO ABAIXO.
+##### SAIDA DO COMNADO ACIMA MOSTRA QUE A MAQUINA PEGOU [IP], PARA CERTIFICAR QUE A MAQUINA ESTA NA REDE, REALIZE UM PING NA [URL] DO ARCHLINUX:
+<pre><code>[root@archlinux ~]# ping www.archlinux.org
+PING www.archlinux.org (95.217.163.246) 56(84) bytes of data.
+64 bytes from archlinux.org (95.217.163.246): icmp_seq=1 ttl=54 time=107 ms
+64 bytes from archlinux.org (95.217.163.246): icmp_seq=2 ttl=54 time=107 ms
+64 bytes from archlinux.org (95.217.163.246): icmp_seq=3 ttl=54 time=107 ms
+64 bytes from archlinux.org (95.217.163.246): icmp_seq=4 ttl=54 time=107 ms</code></pre>
+##### SE A [URL] DO ARCHLINUX.ORG PINGAR, SUA MAQUINA ESTA CONECTADA NA REDE, CASO CONTRARIO, VERIFICAR AS CONFIGURAÇÕES DE REDE ANTES DE PROSSEGUIR COM O PROCEDIMENTO ABAIXO.
 
 *  Installing the base system:
 <pre><code>[root@archlinux ~]# pacstrap -i /mnt base base-devel</code></pre>
