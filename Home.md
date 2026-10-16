@@ -100,3 +100,6 @@
 ###
 
 * **ARCH_LINUX - [VIRTUAL MACHINE MANAGER/LIBVIRT]**
+<li>
+<a https://github.com/cellini-thiago/Arch_Linux/wiki/AJUSTAR-A-MEM%C3%93RIA-DE-UMA-VM-PELO-VIRSH-(VIRTUAL-MACHINE-MANAGER-LIBVIRT) [Arch_Linux] </a>
+</li>
