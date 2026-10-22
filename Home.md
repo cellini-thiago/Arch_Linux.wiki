@@ -100,3 +100,6 @@
 ###
 
 * **ARCH_LINUX - [GAMER]**
+<li>
+<a href="https://github.com/cellini-thiago/Arch_Linux/wiki/Configuring PS4/Q300 Control by Bluetoothctl">Configuring PS4/Q300 Control by Bluetoothctl [Arch Linux] </a>
+</li>
